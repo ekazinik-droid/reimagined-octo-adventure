@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics SaaS Platform - Wadi Digital</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">📊</span>
+          <h1>Analytics Pro</h1>
+        </div>
+        <nav class="nav">
+          <a href="#" class="nav-link active">Dashboard</a>
+          <a href="#" class="nav-link">Reports</a>
+          <a href="#" class="nav-link">Settings</a>
+          <button class="btn-logout">Sign Out</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Metrics Grid -->
+      <section class="metrics-section">
+        <h2>Key Performance Indicators</h2>
+        <div class="metrics-grid" id="metricsGrid">
+          <!-- Dynamically populated -->
+        </div>
+      </section>
+
+      <!-- Charts Section -->
+      <section class="charts-section">
+        <div class="chart-container">
+          <h3>User Growth & Revenue</h3>
+          <canvas id="trendsChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <h3>Conversion Funnel</h3>
+          <canvas id="funnelChart"></canvas>
+        </div>
+      </section>
+
+      <!-- Interactive Features -->
+      <section class="features-section">
+        <h2>Real-time Features</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>🔔 Event Tracking</h3>
+            <button class="btn-primary" onclick="trackEvent()">Track Event</button>
+            <p id="eventStatus"></p>
+          </div>
+          <div class="feature-card">
+            <h3>⚡ Live Updates</h3>
+            <button class="btn-primary" onclick="refreshData()">Refresh Data</button>
+            <p id="lastUpdate">Never updated</p>
+          </div>
+          <div class="feature-card">
+            <h3>📧 Notifications</h3>
+            <button class="btn-primary" onclick="showNotification()">Test Alert</button>
+            <p id="notificationMsg"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>🚀 Built with Node.js & Modern Web Technologies | Wadi Digital Showcase</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
